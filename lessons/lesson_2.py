@@ -1,14 +1,6 @@
+from lessons.lesson_1 import Car
+
 # родительский класс, суперкласс, предок
-class Car:
-    def __init__(self, marka, color):
-        self.marka = marka
-        self.color = color
-
-    def drive_to(self, destination):
-        print(f'Машина марки {self.marka} едет в сторону {destination}')
-
-    def change_color(self, new_color):
-        self.color = new_color
 
 # дочерные классы, потомки, подклассы
 class ElectroCar(Car):
@@ -36,17 +28,18 @@ class ElectroCar(Car):
 class SportCar(Car):
     pass
 
-tesla = ElectroCar('Tesla', 'blue')
-print(tesla.marka, tesla.color, tesla.battery)
-tesla.drive_to("Бишкек")
-tesla.charge_battery()
+if __name__ == "__main__":
+    tesla = ElectroCar('Tesla', 'blue')
+    print(tesla.marka, tesla.color, tesla.battery)
+    tesla.drive_to("Бишкек")
+    tesla.charge_battery()
 
-# полиморфизм
-car1 = Car("Mercedes", "blue")
-ferrari = SportCar('Ferrari', 'red')
+    # полиморфизм
+    car1 = Car("Mercedes", "blue")
+    ferrari = SportCar('Ferrari', 'red')
 
-tesla.drive_to(destination="Каракол")
-car1.drive_to(destination="Каракол")
-ferrari.drive_to(destination="Каракол")
+    tesla.drive_to(destination="Каракол")
+    car1.drive_to(destination="Каракол")
+    ferrari.drive_to(destination="Каракол")
 
 
