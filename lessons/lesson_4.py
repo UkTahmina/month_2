@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-class Ntification:
+class Ntification(ABC):
     @abstractmethod
     def send(self, message):
         pass

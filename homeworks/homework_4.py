@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-class File:
+class File(ABC):
     @abstractmethod
     def open(self):
         pass
@@ -48,6 +48,20 @@ files = [
 for file in files:
     file.open()
     file.get_file_info()
+    print()
+
+try:
+    a = File()
+except ValueError as error:
+    print()
+
+class ArchiveFile(File):
+    def open(self):
+        print("Открыть архив")
+
+try:
+    b = ArchiveFile()
+except ValueError as error:
     print()
 
 # Не получится создать объект File и объекты класса ArchiveFile, тк не все обязательные методы выполняются

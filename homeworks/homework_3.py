@@ -1,9 +1,9 @@
 TRIP_COST = 20
 
 class TransportCard:
-    def __init__(self, owner, balance = 0):
+    def __init__(self, owner):
         self.__owner = owner
-        self.__balance = balance
+        self.__balance = 0
 
     def get_owner(self):
         return self.__owner

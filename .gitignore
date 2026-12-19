@@ -1,4 +1,7 @@
 # created by virtualenv automatically
 .idea/
 
+*.db
+*.sqlite
+*.sqlite3
 
